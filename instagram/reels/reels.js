@@ -90,4 +90,54 @@ window.REELS = {
       { type: 'end', t: 'cuotas', cta: 'escribime "cuotas" por dm', dur: 2.6 },
     ],
   },
+
+  // Anuncios de Meta (ver docs/negocio/META_ADS.md). Nombran al público en el primer cuadro y
+  // cierran sin decir "por dm", así sirven para WhatsApp o Direct.
+  'ad-seguros-1-registro': {
+    music: { track: 'noche', bar: 4 },
+    scenes: [
+      { type: 'word', t: 'vencimientos', label: 'productores de seguros:', above: true, dur: 1.8 },
+      {
+        type: 'log', dur: 5.4,
+        rows: [
+          ['08:00', 'póliza 0213 vence en 7 días'],
+          ['08:00', 'whatsapp al asegurado'],
+          ['08:00', 'mail con el detalle'],
+          ['08:01', 'resumen al productor'],
+          ['08:01', 'vos: todavía con el mate'],
+        ],
+      },
+      { type: 'end', t: 'avisos', cta: 'escribime "avisos"', dur: 2.6 },
+    ],
+  },
+
+  'ad-seguros-2-a-mano': {
+    music: { track: 'progresivo', bar: 8 },
+    scenes: [
+      { type: 'word', t: 'otra vez', label: 'productor de seguros, lunes 9 am:', above: true, dur: 1.8 },
+      {
+        type: 'list', dur: 6,
+        items: [
+          'buscar qué pólizas vencen',
+          'avisar uno por uno',
+          'mandar el cupón de pago',
+          'preguntar si ya pagaron',
+          'anotar quién contestó',
+        ],
+      },
+      { type: 'end', t: 'avisos', cta: 'escribime "avisos"', dur: 2.6 },
+    ],
+  },
+
+  'ad-seguros-3-planilla': {
+    music: { track: 'tranqui', bar: 4 },
+    scenes: [
+      { type: 'word', t: 'tu planilla', label: 'productores de seguros: no cambies', above: true, dur: 2 },
+      {
+        type: 'flow', label: 'se conecta y trabaja sola', dur: 6,
+        nodes: ['tu planilla, como está', 'póliza por vencer', 'aviso al asegurado', 'recordatorio si no contesta', 'resumen para vos'],
+      },
+      { type: 'end', t: 'avisos', cta: 'escribime "avisos"', dur: 2.6 },
+    ],
+  },
 };

@@ -18,6 +18,7 @@ pnpm build     # build a dist/
 ### Negocio
 - [`HOJA_DE_RUTA.md`](docs/negocio/HOJA_DE_RUTA.md): qué vendo, cómo consigo clientes, laboratorio y semana tipo.
 - [`CLIENTES.md`](docs/negocio/CLIENTES.md): plan para conseguir clientes, nichos, canales, rutina y checklist.
+- [`META_ADS.md`](docs/negocio/META_ADS.md): primera campaña de Meta Ads y guía para armarla y leerla.
 - [`L20N_Prospectos.xlsx`](docs/negocio/L20N_Prospectos.xlsx): prospectos.
 - [`CONTACTOS_PULSO.txt`](docs/negocio/CONTACTOS_PULSO.txt): clientes posibles en San Juan para Pulso, con mensajes.
 - [`CONTACTOS_L20N.txt`](docs/negocio/CONTACTOS_L20N.txt): clientes freelance, trabajo, agencias y red por área (Brühl, Köln, Bonn y remoto), con mensajes.
